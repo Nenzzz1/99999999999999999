@@ -1,0 +1,525 @@
+{
+  "users": [
+    {
+      "id": "u_admin",
+      "email": "admin@video.local",
+      "username": "Администратор",
+      "passwordHash": "bd9687aa8b26ca716c62e05414a4f2bd9dbe3ccd82026b1a2d5dc99b0008e4935bdb3f7dac3457966b812dcff83f3b39b6e201fdc4977f4d05dc57a02f850e2d",
+      "salt": "96a1ef7ba783c7ae85c73d89b2832bbe",
+      "role": "admin",
+      "createdAt": 1796550117788
+    },
+    {
+      "id": "u_user",
+      "email": "user@video.local",
+      "username": "Иван",
+      "passwordHash": "1af4cb60244aeb3808b218cfb3a28c4a302afe7a752e0368608dfc6da800bf9265690f3032787c74141af7974240a068cbd1deaf0baccee65727470d5ab128c1",
+      "salt": "53338e57bde257a218d1c6dd37374a78",
+      "role": "user",
+      "createdAt": 1796722917788
+    },
+    {
+      "id": "u_anna",
+      "email": "anna@video.local",
+      "username": "Анна",
+      "passwordHash": "6ed3bab2861636d5621d3deacfda4d548dc9dd5102fe59023821bac084385410ed07d1108f5391f9497c17e23bc9c61f6fa926b21e7211ec3c23cb216265f3ef",
+      "salt": "dc22b26e3d376bea8e501e00faa0285e",
+      "role": "user",
+      "createdAt": 1796895717788
+    },
+    {
+      "id": "u_ad0a33d23362246f",
+      "email": "1@gmail.com",
+      "username": "123",
+      "passwordHash": "36965ef9a6b386ef7c37e487d6e59f0e129e9428e5a036fca1bc98e5becf1298028e9719810b56c5a39559649133540ed9f8ac8f201e613f7cea805636d2ba0b",
+      "salt": "0a84d972473509c54f263c6be25cc10a",
+      "role": "user",
+      "createdAt": 1797415331013
+    }
+  ],
+  "videos": [
+    {
+      "id": "v1",
+      "title": "Big Buck Bunny — классика анимации",
+      "description": "Короткометражный анимационный фильм Blender Foundation. Отличный пример открытого контента.",
+      "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+      "thumbnailUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/BigBuckBunny.jpg",
+      "authorId": "u_user",
+      "authorName": "Иван",
+      "status": "published",
+      "commentsEnabled": true,
+      "views": 1284,
+      "createdAt": 1797068517788
+    },
+    {
+      "id": "v2",
+      "title": "Elephants Dream — первый открытый фильм",
+      "description": "Экспериментальный анимационный фильм, созданный сообществом Blender.",
+      "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4",
+      "thumbnailUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/ElephantsDream.jpg",
+      "authorId": "u_anna",
+      "authorName": "Анна",
+      "status": "published",
+      "commentsEnabled": true,
+      "views": 742,
+      "createdAt": 1797154917788
+    },
+    {
+      "id": "v3",
+      "title": "Sintel — фэнтези-история",
+      "description": "Анимационный фильм о девушке и её драконе. Музыка и визуальный ряд.",
+      "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4",
+      "thumbnailUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/Sintel.jpg",
+      "authorId": "u_user",
+      "authorName": "Иван",
+      "status": "published",
+      "commentsEnabled": true,
+      "views": 986,
+      "createdAt": 1797241317788
+    },
+    {
+      "id": "v4",
+      "title": "For Bigger Blazes — короткий ролик",
+      "description": "Небольшое демо-видео для проверки плеера и интерфейса.",
+      "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+      "thumbnailUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/ForBiggerBlazes.jpg",
+      "authorId": "u_anna",
+      "authorName": "Анна",
+      "status": "published",
+      "commentsEnabled": false,
+      "views": 415,
+      "createdAt": 1797349317788
+    },
+    {
+      "id": "v5",
+      "title": "Tears of Steel — научная фантастика",
+      "description": "Фильм Blender Foundation в жанре sci-fi. Скрыт модератором для примера.",
+      "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+      "thumbnailUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/TearsOfSteel.jpg",
+      "authorId": "u_user",
+      "authorName": "Иван",
+      "status": "hidden",
+      "commentsEnabled": true,
+      "views": 132,
+      "createdAt": 1797392517788
+    },
+    {
+      "id": "v6",
+      "title": "Rutube — пример интерактивного видео",
+      "description": "Ролик с Rutube. Площадка доступна в РФ без VPN, воспроизводится встроенным плеером.",
+      "videoUrl": "https://rutube.ru/video/c58d26a4cee64df61b940e8d8d5d4445/",
+      "thumbnailUrl": "https://pic.rtbcdn.ru/video/2024-11-06/60/fd/60fd405fd7c430cb8dcc846325fa7e03.jpg?size=l",
+      "authorId": "u_anna",
+      "authorName": "Анна",
+      "status": "published",
+      "commentsEnabled": true,
+      "views": 634,
+      "createdAt": 1797370917788
+    },
+    {
+      "id": "v7",
+      "title": "Одноклассники — основы веб-дизайна",
+      "description": "Видео с ok.ru: практика в Figma и создание первого макета. Доступно в РФ.",
+      "videoUrl": "https://ok.ru/video/1570439958787",
+      "thumbnailUrl": "https://iv.okcdn.ru/i?r=BEH7dJIjJJO0pjyIf46vcZ9AoSczKlA7HM7irDSSKqq_6OsQRQWLLZFsvveR5pBK46m5CqdNleAEysdLnA60zUgQ&fn=external_8",
+      "authorId": "u_user",
+      "authorName": "Иван",
+      "status": "published",
+      "commentsEnabled": true,
+      "views": 358,
+      "createdAt": 1797381717788
+    },
+    {
+      "id": "v8",
+      "title": "Rutube — что такое oEmbed",
+      "description": "Ещё один пример ролика с Rutube: как сайты встраивают видео со сторонних площадок.",
+      "videoUrl": "https://rutube.ru/video/190d1d5f4081959426a3b2c915849291/",
+      "thumbnailUrl": "https://pic.rtbcdn.ru/video/59/95/5995979df8d1a9948a6a821505d338e2.jpg?size=l",
+      "authorId": "u_anna",
+      "authorName": "Анна",
+      "status": "published",
+      "commentsEnabled": false,
+      "views": 271,
+      "createdAt": 1797396117788
+    },
+    {
+      "id": "v9",
+      "title": "Rutube — вставка html-кода",
+      "description": "Видео из документации 1С-Битрикс о размещении роликов на сайте через html-код.",
+      "videoUrl": "https://rutube.ru/video/58e22e43f86683faa867bf647286ac76/",
+      "thumbnailUrl": "https://pic.rtbcdn.ru/video/6e/ce/6ece6f8f30177518c97e604e7abdd2fd.png?size=l",
+      "authorId": "u_user",
+      "authorName": "Иван",
+      "status": "published",
+      "commentsEnabled": true,
+      "views": 198,
+      "createdAt": 1797403317788
+    }
+  ],
+  "likes": [
+    {
+      "userId": "u_anna",
+      "videoId": "v1",
+      "value": 1
+    },
+    {
+      "userId": "u_user",
+      "videoId": "v2",
+      "value": 1
+    },
+    {
+      "userId": "u_anna",
+      "videoId": "v3",
+      "value": 1
+    },
+    {
+      "userId": "u_user",
+      "videoId": "v4",
+      "value": -1
+    },
+    {
+      "userId": "u_user",
+      "videoId": "v9",
+      "value": 1
+    },
+    {
+      "userId": "u_ad0a33d23362246f",
+      "videoId": "v9",
+      "value": 1
+    }
+  ],
+  "comments": [
+    {
+      "id": "c1",
+      "videoId": "v1",
+      "userId": "u_anna",
+      "username": "Анна",
+      "text": "Обожаю этот мультфильм с детства!",
+      "createdAt": 1797342117788,
+      "deleted": false
+    },
+    {
+      "id": "c2",
+      "videoId": "v1",
+      "userId": "u_user",
+      "username": "Иван",
+      "text": "Отличный пример открытой анимации.",
+      "createdAt": 1797352917788,
+      "deleted": false
+    },
+    {
+      "id": "c3",
+      "videoId": "v2",
+      "userId": "u_user",
+      "username": "Иван",
+      "text": "Интересный эксперимент, но сюжет своеобразный.",
+      "createdAt": 1797378117788,
+      "deleted": false
+    },
+    {
+      "id": "c4",
+      "videoId": "v3",
+      "userId": "u_anna",
+      "username": "Анна",
+      "text": "Красивая история и музыка.",
+      "createdAt": 1797399717788,
+      "deleted": false
+    },
+    {
+      "id": "c_a10db48c9731d1bf",
+      "videoId": "v9",
+      "userId": "u_user",
+      "username": "Иван",
+      "text": "rhenj",
+      "createdAt": 1797414177517
+    },
+    {
+      "id": "c_02d93c4b0f97e43c",
+      "videoId": "v9",
+      "userId": "u_ad0a33d23362246f",
+      "username": "123",
+      "text": "yt rhenj",
+      "createdAt": 1797415338825
+    }
+  ],
+  "sessions": {
+    "87d5b82b3c9410fe487af90946cfaafa69dd6633054fdd9e": "u_admin"
+  },
+  "actions": [
+    {
+      "id": "a1",
+      "userId": "u_admin",
+      "userUsername": "Администратор",
+      "actionType": "login",
+      "description": "Вход в систему",
+      "createdAt": 1794822117788
+    },
+    {
+      "id": "a2",
+      "userId": "u_admin",
+      "userUsername": "Администратор",
+      "actionType": "logout",
+      "description": "Выход из аккаунта",
+      "createdAt": 1795686117788
+    },
+    {
+      "id": "a3",
+      "userId": "u_user",
+      "userUsername": "Иван",
+      "actionType": "login",
+      "description": "Вход в систему",
+      "createdAt": 1796118117788
+    },
+    {
+      "id": "ab3ebfe31",
+      "userId": "u_admin",
+      "userUsername": "Администратор",
+      "actionType": "login",
+      "description": "Вход в систему",
+      "videoId": null,
+      "videoUrl": null,
+      "createdAt": 1797414137783
+    },
+    {
+      "id": "ae3fd6a9c",
+      "userId": "u_admin",
+      "userUsername": "Администратор",
+      "actionType": "logout",
+      "description": "Выход из аккаунта",
+      "videoId": null,
+      "videoUrl": null,
+      "createdAt": 1797414163314
+    },
+    {
+      "id": "ad524aecb",
+      "userId": "u_user",
+      "userUsername": "Иван",
+      "actionType": "login",
+      "description": "Вход в систему",
+      "videoId": null,
+      "videoUrl": null,
+      "createdAt": 1797414172151
+    },
+    {
+      "id": "ac0de3bbe",
+      "userId": "u_user",
+      "userUsername": "Иван",
+      "actionType": "like",
+      "description": "Поставили Like",
+      "videoId": "v9",
+      "videoUrl": "19c334677096410b2986270dd25347ebb9bbcbc1f99db8d37e02711602c8d879776e5bb2ebb952e2cd6aa766edd973dc2ccdb6679e885370879baed32960e2347e846fc1d67bf91fd151ec29c761ff74",
+      "createdAt": 1797414174311
+    },
+    {
+      "id": "a917feae1",
+      "userId": "u_user",
+      "userUsername": "Иван",
+      "actionType": "comment",
+      "description": "Оставил комментарий",
+      "videoId": "v9",
+      "videoUrl": "0e483c2fd188e59d28556d667e5788f2f23fa40cce6b792e29d55f8e2abc984825859aeea2f72b15792bc8563c9fa54caf184ea181e185caaa171891fc6acf15ebbd1dd34c42564ada49f78a61acbc1d",
+      "createdAt": 1797414177517
+    },
+    {
+      "id": "a559cef1e",
+      "userId": "u_user",
+      "userUsername": "Иван",
+      "actionType": "logout",
+      "description": "Выход из аккаунта",
+      "videoId": null,
+      "videoUrl": null,
+      "createdAt": 1797414178249
+    },
+    {
+      "id": "a01d65681",
+      "userId": "u_admin",
+      "userUsername": "Администратор",
+      "actionType": "login",
+      "description": "Вход в систему",
+      "videoId": null,
+      "videoUrl": null,
+      "createdAt": 1797414188364
+    },
+    {
+      "id": "aa5ccbf92",
+      "userId": "u_admin",
+      "userUsername": "Администратор",
+      "actionType": "logout",
+      "description": "Выход из аккаунта",
+      "videoId": null,
+      "videoUrl": null,
+      "createdAt": 1797414576293
+    },
+    {
+      "id": "af5d801cb",
+      "userId": "u_user",
+      "userUsername": "Иван",
+      "actionType": "login",
+      "description": "Вход в систему",
+      "videoId": null,
+      "videoUrl": null,
+      "createdAt": 1797414584691
+    },
+    {
+      "id": "ac651bc9e",
+      "userId": "u_user",
+      "userUsername": "Иван",
+      "actionType": "like",
+      "description": "Поставили Dislike",
+      "videoId": "v9",
+      "videoUrl": "efdd41b16f1c1e3dd02abd78ebeec5e76583a0e88ade09684ae8b453c0fdf543152f3f9e20d4082837558e843eee09bf4ae00f0c2dabc1d6d51aa3c06ae24c1351346f65ac4e4a0aec7311ec55b8f80c",
+      "createdAt": 1797414587456
+    },
+    {
+      "id": "a6a5daa27",
+      "userId": "u_user",
+      "userUsername": "Иван",
+      "actionType": "like",
+      "description": "Поставили Like",
+      "videoId": "v9",
+      "videoUrl": "4148126b43d979219bfc1b911f367e35a5e8589b54da6eff0696bb3d4c9cb5141487d40b00dd1586a8aa05043e254183bd921ed01174176b53be02da88f83299e299aa14c0e3cb62c761da1ee115b2f8",
+      "createdAt": 1797414587951
+    },
+    {
+      "id": "a3ce5db13",
+      "userId": "u_user",
+      "userUsername": "Иван",
+      "actionType": "logout",
+      "description": "Выход из аккаунта",
+      "videoId": null,
+      "videoUrl": null,
+      "createdAt": 1797414589062
+    },
+    {
+      "id": "a2ae25347",
+      "userId": "u_admin",
+      "userUsername": "Администратор",
+      "actionType": "login",
+      "description": "Вход в систему",
+      "videoId": null,
+      "videoUrl": null,
+      "createdAt": 1797414596618
+    },
+    {
+      "id": "afd3a1fee",
+      "userId": "u_admin",
+      "userUsername": "Администратор",
+      "actionType": "logout",
+      "description": "Выход из аккаунта",
+      "videoId": null,
+      "videoUrl": null,
+      "createdAt": 1797414847515
+    },
+    {
+      "id": "af74a036f",
+      "userId": "u_user",
+      "userUsername": "Иван",
+      "actionType": "login",
+      "description": "Вход в систему",
+      "videoId": null,
+      "videoUrl": null,
+      "createdAt": 1797414856960
+    },
+    {
+      "id": "ab0d2ac9e",
+      "userId": "u_user",
+      "userUsername": "Иван",
+      "actionType": "like",
+      "description": "Поставили Like",
+      "videoId": "v9",
+      "videoUrl": "733fce6d19e4db5a62707c3c3e59cbcfda02fc5cd227779b782e6d9a34fe4485300805919407a9361c06c38a8e83401c8cf249aac1e51057f0050fe1389fe7cca90f4bdf791b31cc4e45ad378682c200",
+      "createdAt": 1797414860406
+    },
+    {
+      "id": "a0f93efb3",
+      "userId": "u_user",
+      "userUsername": "Иван",
+      "actionType": "like",
+      "description": "Поставили Dislike",
+      "videoId": "v9",
+      "videoUrl": "72533605dae9ab91874ae44f10e4e2fe702110ae3f2004853a28397709a730e5d11f14febb07f91adc17774afd1f5dc11fdde85997a2abd61a30a7bddbedeebc355735efd90775f9d35ad16664c1b5ca",
+      "createdAt": 1797414860709
+    },
+    {
+      "id": "af1b5838b",
+      "userId": "u_user",
+      "userUsername": "Иван",
+      "actionType": "like",
+      "description": "Поставили Like",
+      "videoId": "v9",
+      "videoUrl": "665592d9c6c86f6c8d94c5d6efa46a309fa5b753060885e5f9a9d0007d37c8eaa079432b158734bf568df7f804bea5302124c6bb4459bd975d4641db5a85441648039d53612aa012e4035bef8865583e",
+      "createdAt": 1797414861053
+    },
+    {
+      "id": "a7d746818",
+      "userId": "u_user",
+      "userUsername": "Иван",
+      "actionType": "logout",
+      "description": "Выход из аккаунта",
+      "videoId": null,
+      "videoUrl": null,
+      "createdAt": 1797414861931
+    },
+    {
+      "id": "adc94784e",
+      "userId": "u_admin",
+      "userUsername": "Администратор",
+      "actionType": "login",
+      "description": "Вход в систему",
+      "videoId": null,
+      "videoUrl": null,
+      "createdAt": 1797414873461
+    },
+    {
+      "id": "af95f801c",
+      "userId": "u_admin",
+      "userUsername": "Администратор",
+      "actionType": "logout",
+      "description": "Выход из аккаунта",
+      "videoId": null,
+      "videoUrl": null,
+      "createdAt": 1797415319966
+    },
+    {
+      "id": "a61aaf303",
+      "userId": "u_ad0a33d23362246f",
+      "userUsername": "123",
+      "actionType": "like",
+      "description": "Поставили Like",
+      "videoId": "v9",
+      "videoUrl": "93c4f048e82bbea701ea5e73e3e9792cad93556fb5343b21c4fdb072f00526516a693ee0444e3f7e12889ce5b4f614917fe94a4bb5b344d26224e6ebe489743780f2fa5135a2010b51f87a1eadbfb835",
+      "createdAt": 1797415334266
+    },
+    {
+      "id": "a7e81a1f8",
+      "userId": "u_ad0a33d23362246f",
+      "userUsername": "123",
+      "actionType": "comment",
+      "description": "Оставил комментарий",
+      "videoId": "v9",
+      "videoUrl": "e041e8621f1bb0447c1b1f9aa792195606b66090c72bfc1a57d0df6250439ee33daa878877bf02e18dfafa4122741e6d2f802b45c9ab6a0092c89dddeee5d45275dba7f11099aab2eb3794e877a685c5",
+      "createdAt": 1797415338826
+    },
+    {
+      "id": "a4212e5df",
+      "userId": "u_ad0a33d23362246f",
+      "userUsername": "123",
+      "actionType": "logout",
+      "description": "Выход из аккаунта",
+      "videoId": null,
+      "videoUrl": null,
+      "createdAt": 1797415346150
+    },
+    {
+      "id": "a03d89a13",
+      "userId": "u_admin",
+      "userUsername": "Администратор",
+      "actionType": "login",
+      "description": "Вход в систему",
+      "videoId": null,
+      "videoUrl": null,
+      "createdAt": 1797415355449
+    }
+  ],
+  "seedVersion": 2
+}
